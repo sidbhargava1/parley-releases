@@ -1,0 +1,12 @@
+    <item>
+      <title>Parley 1.1.0</title>
+      <pubDate>Wed, 23 Dec 2026 05:30:53 +0000</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Parley now updates itself. When a new version is ready, the menu says so.</li>
+<li>Everything Parley needs is inside the app, so it no longer depends on a folder elsewhere on your Mac.</li>
+<li>New Canvas page: a painting that fills in as your words settle.</li></ul>]]></description>
+      <enclosure url="https://github.com/sidbhargava1/parley-releases/releases/download/v1.1.0/Parley-1.1.0.dmg" length="1956028" type="application/octet-stream" sparkle:edSignature="SDBgfrZNR/noR4lWNFO8uLK8ta2/+RJ8YNGn08iQ39MJV+Z4XPGYH7E2ahOZlVf6cTzm1fOynjXFy8UC/7L1BA=="/>
+    </item>
