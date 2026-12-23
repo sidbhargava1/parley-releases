@@ -3,6 +3,16 @@
   <channel>
     <title>Parley</title>
     <item>
+      <title>Parley 1.3.0</title>
+      <pubDate>Wed, 23 Dec 2026 22:31:05 +0000</pubDate>
+      <sparkle:version>1.3.0</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Connect Claude Code with a button, so setting up no longer needs Terminal. It's on the Today page until your first word arrives, and always under Backup.</li></ul>]]></description>
+      <enclosure url="https://github.com/sidbhargava1/parley-releases/releases/download/v1.3.0/Parley-1.3.0.dmg" length="2060055" type="application/octet-stream" sparkle:edSignature="oK6QBo9cZVihHsg61a4YYGCcjjeGialpdZEAjZdKeNos2SdfJtzDVnNzn28MJZNevVNJuhsTGfzEmnK+nU0hCQ=="/>
+    </item>
+    <item>
       <title>Parley 1.2.1</title>
       <pubDate>Wed, 23 Dec 2026 14:57:07 +0000</pubDate>
       <sparkle:version>1.2.1</sparkle:version>
