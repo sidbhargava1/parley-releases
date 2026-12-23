@@ -1,0 +1,23 @@
+# Parley releases
+
+Parley teaches you a language by swapping a few words into your AI assistant's replies. This repo holds the Mac app (under Releases) and `appcast.xml`, the feed installed copies check every hour.
+
+## Install
+
+For macOS 14 or later on Apple silicon, with Python 3.9 or later.
+
+1. Download the newest `Parley-<version>.dmg` from Releases, open it, and drag Parley onto Applications.
+2. Open Parley. It isn't notarized by Apple, so macOS blocks the first launch. Dismiss the warning, then choose **Open Anyway** in System Settings, under Privacy & Security.
+3. Connect your assistant. In Terminal, run this for Claude Code, or with `copilot` in place of `claude` for GitHub Copilot CLI:
+
+       python3 /Applications/Parley.app/Contents/Resources/parley/parley.py install claude
+
+## Updates
+
+With Copilot CLI, run the install line again after an update, because Copilot keeps its own copy of the instructions. Claude Code needs nothing.
+
+The menu says when a new version is ready. Each one carries a signature that the installed app checks first. The check sends nothing about you or your words.
+
+## Credits
+
+Updates use [Sparkle](https://sparkle-project.org). Its licence is inside the app. Japanese words were checked against [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) and [KANJIDIC](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project), property of the Electronic Dictionary Research and Development Group, used under its [licence](https://www.edrdg.org/edrdg/licence.html), through [jmdict-simplified](https://github.com/scriptin/jmdict-simplified). Words in the other languages were checked against [Wiktionary](https://en.wiktionary.org).
