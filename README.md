@@ -8,9 +8,11 @@ For macOS 14 or later on Apple silicon, with Python 3.9 or later.
 
 1. Download the newest `Parley-<version>.dmg` from Releases, open it, and drag Parley onto Applications.
 2. Open Parley. It isn't notarized by Apple, so macOS blocks the first launch. Dismiss the warning, then choose **Open Anyway** in System Settings, under Privacy & Security.
-3. Connect your assistant. In Terminal, run this for Claude Code, or with `copilot` in place of `claude` for GitHub Copilot CLI:
+3. Press **Connect** in Parley, then start a new Claude Code session. Your first word arrives with it.
 
-       python3 /Applications/Parley.app/Contents/Resources/parley/parley.py install claude
+For GitHub Copilot CLI, run this in Terminal instead of pressing Connect:
+
+    python3 /Applications/Parley.app/Contents/Resources/parley/parley.py install copilot
 
 ## Updates
 
