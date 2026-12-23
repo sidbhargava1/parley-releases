@@ -3,6 +3,18 @@
   <channel>
     <title>Parley</title>
     <item>
+      <title>Parley 1.2.1</title>
+      <pubDate>Wed, 23 Dec 2026 14:57:07 +0000</pubDate>
+      <sparkle:version>1.2.1</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>The Canvas page opens with your painting already there, and the painting fills the whole pane.</li>
+<li>Paintings are sharper, and are framed a little closer.</li>
+<li>The sidebar has icons, and collapses to just those. Use the button beside the logo, or Control-Command-S.</li></ul>]]></description>
+      <enclosure url="https://github.com/sidbhargava1/parley-releases/releases/download/v1.2.1/Parley-1.2.1.dmg" length="2032257" type="application/octet-stream" sparkle:edSignature="I0TRO2AKTiqORyFwxEwq5VwEnfn/orLE+eUOBN3ZzBcThzYro+2CArwaRiL/9BZBzvMYf/9gaIgUTY/xj4DyCg=="/>
+    </item>
+    <item>
       <title>Parley 1.2.0</title>
       <pubDate>Wed, 23 Dec 2026 13:00:50 +0000</pubDate>
       <sparkle:version>1.2.0</sparkle:version>
