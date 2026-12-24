@@ -3,6 +3,20 @@
   <channel>
     <title>Parley</title>
     <item>
+      <title>Parley 1.4.0</title>
+      <pubDate>Thu, 24 Dec 2026 23:29:14 +0000</pubDate>
+      <sparkle:version>1.4.0</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Hear your words. Press the speaker beside a word on Today, in the menu, or on the Words page. "Play all" says the whole list, and "Hear it slowly" is under each word.</li>
+<li>Japanese, French, Spanish and Hindi are recordings made with Kokoro, and come with the app. Arabic, and words your assistant adds, use your Mac's own voice. There is no Punjabi voice yet.</li>
+<li>It works offline and never speaks unless you press the button.</li>
+<li>The menu is shorter: open Parley, change language, pause, quit. It adds a line when there is an update. Backup is now Settings, and also holds Open at login and Check for updates.</li>
+<li>The dashboard's browser tab now shows the app's icon.</li></ul>]]></description>
+      <enclosure url="https://github.com/sidbhargava1/parley-releases/releases/download/v1.4.0/Parley-1.4.0.dmg" length="7318493" type="application/octet-stream" sparkle:edSignature="Xgm22KjKIj2IJMDGiiY7N+4DTlKDD58Ar7QeLAdgbgSo1cJUt39svq9QfuuxDpWkc6FFU5nNX61XHY2q18T1AQ=="/>
+    </item>
+    <item>
       <title>Parley 1.3.0</title>
       <pubDate>Wed, 23 Dec 2026 22:31:05 +0000</pubDate>
       <sparkle:version>1.3.0</sparkle:version>
